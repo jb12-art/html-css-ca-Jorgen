@@ -1,4 +1,4 @@
-# (Portfolio task) HTML & CSS
+# HTML & CSS
 
 This is the first coding project and it's about learning HTML & CSS.
 
